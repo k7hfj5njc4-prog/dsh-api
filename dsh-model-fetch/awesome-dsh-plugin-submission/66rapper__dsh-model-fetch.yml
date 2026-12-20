@@ -1,0 +1,6 @@
+url: https://github.com/66rapper/dsh-model-fetch
+name: 66rapper/dsh-model-fetch
+category: model
+description:
+  en: 'Adds an Auto model fetch page under Settings where you fill in an API base URL and key, pull every model the endpoint exposes, tick the entries you want and write them into an llm-pi-ai channel with 1M context, 128K max output, text and image input, and high/xhigh/max reasoning tiers by default while non-chat models stay unselected. Writes touch only the contextWindow, maxTokens, input and reasoningEfforts whitelist, are checked against the patched YAML text, backed up before each change and hot-reloaded, and a channel can be deleted or the plugin safely disabled afterwards.'
+  zh: '在「设置 → 自动模型抓取」里填 API 地址与 Key，抓取该端点提供的全部模型，勾选后写入 llm-pi-ai 渠道：默认上下文 100 万、最大输出 128,000、输入文本 + 图像、思考档位 high/xhigh/max，非对话模型默认不勾选，免去逐个手填模型 id；写入只改 contextWindow / maxTokens / input / reasoningEfforts 四个白名单字段，写前备份、写后审计并热重载，渠道可删除，插件也可一键安全停用。模型抓取、自动模型抓取、渠道模型导入是同一种功能的几种叫法，搜其中任意一种都可以找到本插件。'
