@@ -1,0 +1,16 @@
+{
+  "nav": "Model auto-fetch",
+  "title": "Model auto-fetch",
+  "subtitle": "Paste an API base and key, pull every model the endpoint serves, and write the channel with 1M context and 128K output.",
+  "status": "Engine",
+  "channels": "Channels",
+  "models": "Models",
+  "engineVersion": "Engine version",
+  "audit": "Audit channel",
+  "refresh": "Refresh",
+  "fetch": "Fetch models",
+  "apply": "Write config",
+  "delete": "Delete",
+  "stop": "Disable plugin",
+  "disabled": "Disabled"
+}

@@ -1,0 +1,4 @@
+# dsh-model-fetch bundle patch: insert one loader entry for this package.
+- insert:
+    - id: dsh-model-fetch
+      name: dsh-model-fetch
